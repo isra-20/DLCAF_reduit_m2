@@ -1,0 +1,47 @@
+{
+  "dataset": "Dataset1",
+  "num_images": 502,
+  "classes": [
+    "Bacterial Spot",
+    "Early Blight",
+    "Healthy",
+    "Mosaic Virus"
+  ],
+  "accuracy": 0.7768924302788844,
+  "f1_weighted": 0.7835514137234629,
+  "precision_weighted": 0.803813188749755,
+  "recall_weighted": 0.7768924302788844,
+  "confusion_matrix": [
+    [
+      76,
+      4,
+      6,
+      10
+    ],
+    [
+      4,
+      6,
+      0,
+      1
+    ],
+    [
+      15,
+      0,
+      81,
+      8
+    ],
+    [
+      33,
+      0,
+      31,
+      227
+    ]
+  ],
+  "label_order": [
+    "Bacterial Spot",
+    "Early Blight",
+    "Healthy",
+    "Mosaic Virus"
+  ],
+  "timestamp": "2026-11-18T12:31:45.775474"
+}

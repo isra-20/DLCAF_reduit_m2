@@ -1,0 +1,26 @@
+Dataset: Dataset1
+Num images  : 502
+Accuracy    : 0.7769
+F1 weighted : 0.7836
+Precision   : 0.8038
+Recall      : 0.7769
+
+Classification report:
+                precision    recall  f1-score   support
+
+Bacterial Spot       0.59      0.79      0.68        96
+  Early Blight       0.60      0.55      0.57        11
+       Healthy       0.69      0.78      0.73       104
+  Mosaic Virus       0.92      0.78      0.85       291
+
+      accuracy                           0.78       502
+     macro avg       0.70      0.72      0.71       502
+  weighted avg       0.80      0.78      0.78       502
+
+
+Confusion matrix (rows=true, cols=pred):
+Labels: ['Bacterial Spot', 'Early Blight', 'Healthy', 'Mosaic Virus']
+      76      4      6     10
+       4      6      0      1
+      15      0     81      8
+      33      0     31    227

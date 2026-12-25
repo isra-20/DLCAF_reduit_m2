@@ -1,0 +1,18 @@
+# Dossiers de données (trop lourds)
+raw_data/
+Dataset/
+Eval/
+ckpts/
+
+# Fichiers générés
+
+*.pt
+*.pth
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Système
+.DS_Store
